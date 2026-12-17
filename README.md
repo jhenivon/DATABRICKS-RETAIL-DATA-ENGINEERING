@@ -10,6 +10,8 @@ A **proposta é facilitar o entendimento do projeto em uma única visualização
 
 # 3. 👨‍💻 Autor
 Genivon Silva
-Engenheiro de Dados
+
+**Engenheiro de Dados**
+
 - GitHub: https://github.com/jhenivon/
 - LinkedIn: https://www.linkedin.com/in/genivon-silva-69bb9b9b/
