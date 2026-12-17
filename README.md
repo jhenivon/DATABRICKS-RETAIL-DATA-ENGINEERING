@@ -9,7 +9,7 @@ A **proposta é facilitar o entendimento do projeto em uma única visualização
 ![Evidência Orquestracao](docs/images/evidence/02_job_execution.png)
 
 # 3. 👨‍💻 Autor
-Genivon Silva
+**Genivon Silva**
 
 **Engenheiro de Dados**
 
